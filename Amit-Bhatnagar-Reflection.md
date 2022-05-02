@@ -23,12 +23,19 @@ Unexpectedly, the most difficult part of the implementation was figuring out how
 
 Personally, I had a lot of fun using Python to develop the CLI application, and I would consider using it again to build more CLI apps. It was actually quite relaxing compared to my usual React Native workflow where I am constantly being bombarded with errors. In the future, we might consider implementing unit tests to ensure each function worked as per our standards. Scenario testing would also be useful here to emulate a real user’s needs. For example, the program currently requires the user to either input their file paths into the YAML directly or browse for them individually using the file explorer (one-by-one). This is fairly inconvenient for a user wanting to quickly create multiple workflows, and we believe a scenario test would have helped us to realize this sooner. As for integration, I believe that VSCode’s Live Share feature is extremely beneficial in preventing the possibility of merge conflicts in the first place, although this varies based on the type of application. For example, if the application being developed involves refreshing very frequently (like a web or mobile app), this can be problematic; one person’s errors will throw errors on another person’s app instance, forcing all developers to wait until the error is fixed. We have also had issues where the app instance was slow to update, making the development workflow very slow and frustrating.
 ## Process
+
 1. What was most helpful about implementing Kanban and code review in your project?
+
 Implementing Kanban was very helpful to see what tasks we wanted to include, keep all team members accountable, and also budget tasks to see if we had the bandwidth to add more. Additionally, the ability to communicate frequently with developers I was comfortable with was beneficial to our code review process. We were able to complete code reviews quickly and without having to worry about offending anyone.
+
 2. What was most difficult? What would you do differently?
+
 Frankly, nothing was particularly difficult about the Kanban and code review processes. We mainly agreed on the story points and were conducive to one another’s comments in code reviews.
+
 3. What software processes or practices might you want to try again in the future on another project?
+
 I believe it was helpful to work with a team with which I was already comfortable, as it hastened the overall process and allowed us to focus on developing features rather than merely discussing them.
+
 ## Overall
 Considering all the design methods, implementation practices, and software processes you've encountered---compare and contrast how the benefits of the different practices and how they might be useful together.
 
